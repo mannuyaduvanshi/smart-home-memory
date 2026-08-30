@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="forestGrad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D5A43" />
+      <stop offset="100%" stop-color="#1B382A" />
+    </linearGradient>
+    <filter id="dropShadow512" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#forestGrad512)" />
+  <g filter="url(#dropShadow512)" transform="translate(40, 40) scale(0.84)">
+    <path d="M 256 60 L 70 210 L 110 210 L 110 420 L 402 420 L 402 210 L 442 210 Z" fill="#FAF9F5" />
+    <rect x="186" y="230" width="140" height="190" rx="16" fill="#2D5A43" />
+    <rect x="210" y="255" width="40" height="40" rx="8" fill="#34D399" />
+    <rect x="262" y="255" width="40" height="40" rx="8" fill="#FAF9F5" />
+    <rect x="210" y="307" width="40" height="40" rx="8" fill="#FAF9F5" />
+    <rect x="262" y="307" width="40" height="40" rx="8" fill="#34D399" />
+    <circle cx="256" cy="150" r="28" fill="#34D399" />
+    <path d="M 244 150 L 268 150 M 256 138 L 256 162" stroke="#1B382A" stroke-width="5" stroke-linecap="round" />
+  </g>
+</svg>

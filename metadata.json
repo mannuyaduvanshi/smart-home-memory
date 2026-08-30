@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home Memory",
+  "description": "AI-powered home inventory and digital memory assistant with real-time voice, flexible hierarchy, secure areas, QR codes, and PDF generation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

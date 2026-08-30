@@ -1,0 +1,62 @@
+{
+  "name": "Smart Home Memory",
+  "short_name": "HomeMemory",
+  "description": "AI-powered home inventory and digital memory assistant with voice, 2D floor plans, QR tags, and PDF archives.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF9F5",
+  "theme_color": "#2D5A43",
+  "categories": ["utilities", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Talk to AI Assistant",
+      "short_name": "Voice AI",
+      "description": "Open voice assistant for hands-free query or storing items",
+      "url": "/?action=voice",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Scan Room or Item QR",
+      "short_name": "Scan QR",
+      "description": "Use camera to scan QR sticker",
+      "url": "/?action=scan",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Add Item / Room",
+      "short_name": "Add Item",
+      "description": "Quickly add a new item or room",
+      "url": "/?action=add",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "2D Floor Plan",
+      "short_name": "Floor Plan",
+      "description": "View interactive 2D room layout",
+      "url": "/?tab=floorplan",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    }
+  ]
+}
